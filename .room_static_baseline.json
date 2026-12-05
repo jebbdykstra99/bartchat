@@ -1,0 +1,49 @@
+{
+  "sourceCommit": "4ca4946bc29fe5143588d283b9d35656c45c1c00",
+  "note": "Pre-existing room_static_check findings. CI prints them as warnings and fails on any new finding, a stale shell pin, or the legal-bar lint.",
+  "counts": {
+    "sitemap": 10
+  },
+  "findings": [
+    {
+      "code": "sitemap",
+      "msg": "indexable page missing from sitemap.xml: blue.html"
+    },
+    {
+      "code": "sitemap",
+      "msg": "indexable page missing from sitemap.xml: east-bay.html"
+    },
+    {
+      "code": "sitemap",
+      "msg": "indexable page missing from sitemap.xml: green.html"
+    },
+    {
+      "code": "sitemap",
+      "msg": "indexable page missing from sitemap.xml: orange.html"
+    },
+    {
+      "code": "sitemap",
+      "msg": "indexable page missing from sitemap.xml: peninsula-nights.html"
+    },
+    {
+      "code": "sitemap",
+      "msg": "indexable page missing from sitemap.xml: red.html"
+    },
+    {
+      "code": "sitemap",
+      "msg": "indexable page missing from sitemap.xml: sfo.html"
+    },
+    {
+      "code": "sitemap",
+      "msg": "indexable page missing from sitemap.xml: south-bay.html"
+    },
+    {
+      "code": "sitemap",
+      "msg": "indexable page missing from sitemap.xml: transbay.html"
+    },
+    {
+      "code": "sitemap",
+      "msg": "indexable page missing from sitemap.xml: yellow.html"
+    }
+  ]
+}
