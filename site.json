@@ -418,5 +418,72 @@
     "notifs": true
   },
   "minAge": 18,
-  "accountsOpen": true
+  "accountsOpen": true,
+  "heroImages": {
+    "interval": 7000,
+    "backsplash": "#101820",
+    "scrim": "linear-gradient(180deg, rgba(16,24,32,.06) 0%, rgba(16,24,32,.04) 45%, rgba(16,24,32,.16) 75%, rgba(11,16,22,.34) 100%)",
+    "items": [
+      {
+        "id": "bt01",
+        "src": "/assets/hero/bt01-west-oakland-tracks-1200.webp",
+        "srcSm": "/assets/hero/bt01-west-oakland-tracks-600.webp",
+        "fallback": "/assets/hero/bt01-west-oakland-tracks-1200.jpg",
+        "w": 1200,
+        "h": 800,
+        "focal": "50% 50%",
+        "alt": "A BART train curving along elevated tracks in West Oakland under a blue sky.",
+        "credit": "4300streetcar",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:BART_Blue_Line_train_departing_West_Oakland_January_2026.jpg",
+        "modified": "cropped"
+      },
+      {
+        "id": "bt02",
+        "src": "/assets/hero/bt02-millbrae-station-1200.webp",
+        "srcSm": "/assets/hero/bt02-millbrae-station-600.webp",
+        "fallback": "/assets/hero/bt02-millbrae-station-1200.jpg",
+        "w": 1200,
+        "h": 800,
+        "focal": "50% 50%",
+        "alt": "The BART platform and canopy at Millbrae station seen from above in clear daylight.",
+        "credit": "4300streetcar",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Millbrae_station_BART_platform_January_2026.jpg",
+        "modified": "cropped"
+      },
+      {
+        "id": "bt03",
+        "src": "/assets/hero/bt03-twin-trains-daly-city-1200.webp",
+        "srcSm": "/assets/hero/bt03-twin-trains-daly-city-600.webp",
+        "fallback": "/assets/hero/bt03-twin-trains-daly-city-1200.jpg",
+        "w": 1200,
+        "h": 800,
+        "focal": "50% 55%",
+        "alt": "Two BART trains side by side at Daly City station on a clear morning.",
+        "credit": "4300streetcar",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:BART_trains_at_Daly_City_January_2026.jpg",
+        "modified": "cropped"
+      },
+      {
+        "id": "bt04",
+        "src": "/assets/hero/bt04-fleet-of-the-future-1200.webp",
+        "srcSm": "/assets/hero/bt04-fleet-of-the-future-600.webp",
+        "fallback": "/assets/hero/bt04-fleet-of-the-future-1200.jpg",
+        "w": 1200,
+        "h": 800,
+        "focal": "45% 50%",
+        "alt": "A white BART Fleet of the Future train pulling into Coliseum station.",
+        "credit": "Insightwm",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Orange_Line_BART_Fleet_of_the_Future_Train_at_Coliseum_station.jpg",
+        "modified": "cropped"
+      }
+    ]
+  }
 }
